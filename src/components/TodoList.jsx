@@ -132,7 +132,7 @@ const styles = StyleSheet.create({
   },
 
   addButton: {
-    backgroundColor: "#ff00aa",
+    backgroundColor: "#636363",
     paddingHorizontal: 20,
     justifyContent: "center",
     marginLeft: 10,
@@ -150,7 +150,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     padding: 15,
     borderBottomWidth: 1,
-    backgroundColor: "#fd0087c6",
+    backgroundColor: "#7e7b7dc6",
     borderRadius: 5,
     marginBottom: 10,
   },
